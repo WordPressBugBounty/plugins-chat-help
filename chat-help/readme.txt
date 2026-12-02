@@ -4,7 +4,7 @@ Tags: whatsapp, whatsapp business, whatsapp chat, click to chat, woocommerce wha
 Requires at least: 5.7
 Tested up to: 7.1
 Requires PHP: 7.0
-Stable tag: 3.8.2
+Stable tag: 3.8.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Add a WhatsApp chat button, WooCommerce WhatsApp order button & click-to-chat floating widget. Capture leads & convert visitors via chat.
@@ -25,7 +25,7 @@ By offering multiple layouts (Simple Button, Single Agent, Single Form, Multi-Ag
 
 With Chat Help, you’re not just adding a button—you’re creating a complete **WhatsApp customer support system** inside WordPress with a built-in **analytics dashboard** to track real visitors, views, conversions, and leads over time.
 
-[youtube https://youtu.be/B_xfMNOLP2A]
+[youtube https://youtu.be/fZA5RM5cYS4]
 
 **👁️[Plugin Demo](https://wpchathelp.com/) | 📖 [Documentation](https://wpchathelp.com/docs/) | 🚀[Pro Version](https://wpchathelp.com/pricing/) | 👩🏼‍💻[Support](https://wordpress.org/support/plugin/chat-help/) | 🌟[Rate this plugin](https://wordpress.org/support/plugin/chat-help/reviews/#new-post)**
 
@@ -144,7 +144,7 @@ Pro options are now shown right inside the free admin with a **"PRO" badge** ins
 	
 ➡️ **[Eventful – Events Showcase and Filter Bar for The Events Calendar](https://wordpress.org/plugins/eventful/)** -  An event display plugin for The Events Calendar that helps you showcase events in clean, modern, and fully responsive layouts without any coding.
 
-➡️ **[Greet – Video Bubble Warm Welcome Plugin](https://wordpress.org/plugins/greet-bubble/)** - A video welcome bubble plugin that helps you greet visitors warmly and provide quick contact options to boost engagement.
+➡️ **[GreetPlayer – Video Player, Video Bubble & Audio Player Plugin](https://wordpress.org/plugins/greet-bubble/)** – Add personalized video welcome bubbles, embed customizable video and audio players, organize playlists, and capture visitor leads with interactive calls to action.
 
 ➡️ **[Domain For Sale](https://wordpress.org/plugins/domain-for-sale/)** - A domain listing and offer management plugin that helps you list domains, collect buyer offers, and manage secure sales with escrow payments directly from WordPress.
 
@@ -253,6 +253,9 @@ Yes. Multiple agents are supported in the **[premium version](https://wpchathelp
 18. WhatsApp Button widget for Elementor.
 
 == Changelog ==
+= 3.8.3 – 01 December 2026 =
+* Tested: WordPress 7.2 compatibility.
+
 = 3.8.2 – 25 November 2026 =
 * Security: The Thank You Page button shows order details only with the order key, and for a registered customer's order only to that customer. Please update if you use this button.
 * Fixed: In block themes, the Thank You Page text and button were printed above the page header. They are now inside the order confirmation.
