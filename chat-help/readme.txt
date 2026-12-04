@@ -2,9 +2,9 @@
 Contributors: ThemeAtelier, faysal61, shshakib2001, tamimaziz
 Tags: whatsapp, whatsapp business, whatsapp chat, click to chat, woocommerce whatsapp
 Requires at least: 5.7
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.0
-Stable tag: 3.8.3
+Stable tag: 3.8.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Add a WhatsApp chat button, WooCommerce WhatsApp order button & click-to-chat floating widget. Capture leads & convert visitors via chat.
@@ -140,7 +140,7 @@ Pro options are now shown right inside the free admin with a **"PRO" badge** ins
 
 == OTHER AMAZING PRODUCTS FROM ThemeAtelier ==
 
-➡️ **[WhatsApp Chat Help](https://wordpress.org/plugins/chat-help/)** -  A flexible WhatsApp chat plugin that helps website visitors start instant conversations with you directly from your WordPress site.
+➡️ **[Darkify – Dark Mode & Night Mode for Website & Admin (Dark Theme Included)](https://wordpress.org/plugins/chat-help/)** -  Darkify Dark Mode adds dark mode and night mode to WordPress websites and admin dashboards using a fast, lightweight, customizable dark mode toggle.
 	
 ➡️ **[Eventful – Events Showcase and Filter Bar for The Events Calendar](https://wordpress.org/plugins/eventful/)** -  An event display plugin for The Events Calendar that helps you showcase events in clean, modern, and fully responsive layouts without any coding.
 
@@ -253,6 +253,9 @@ Yes. Multiple agents are supported in the **[premium version](https://wpchathelp
 18. WhatsApp Button widget for Elementor.
 
 == Changelog ==
+= 3.8.4 – 04 December 2026 =
+* Security: The chat editor and preview only accept numeric chat IDs from the page address, so a crafted admin link can no longer send other requests with your login. Please update.
+
 = 3.8.3 – 01 December 2026 =
 * Tested: WordPress 7.2 compatibility.
 
